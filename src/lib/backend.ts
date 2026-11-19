@@ -10,5 +10,5 @@
  * funciona porque `next dev` também roda em HTTP.
  */
 export const API_URL = (
-  process.env.NEXT_PUBLIC_API_URL ?? "https://painel.lspk.com.br"
+  process.env.NEXT_PUBLIC_API_URL ?? "https://lspk.com.br"
 ).replace(/\/+$/, "");
