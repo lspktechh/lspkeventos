@@ -4,6 +4,7 @@ import { useEffect, useState, useCallback, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { QRCodeSVG, QRCodeCanvas } from "qrcode.react";
 import { CreditosParceiros } from "@/components/CreditosParceiros";
+import { AdBanner } from "@/components/AdBanner";
 import { CheckIcon, ClockIcon, FlaskIcon, MapPinIcon } from "@/components/Icons";
 import { jsPDF } from "jspdf";
 import {
@@ -802,6 +803,9 @@ export default function CheckInPage() {
             Sair
           </button>
         </div>
+
+        {/* Anúncio discreto no rodapé, longe do QR Code */}
+        <AdBanner slot="5022502518" format="auto" />
 
         {/* Footer */}
         <p className="text-center text-xs text-[var(--muted-foreground)] pt-4">

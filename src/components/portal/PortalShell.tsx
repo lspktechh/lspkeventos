@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { CreditosParceiros } from "@/components/CreditosParceiros";
+import { AdBanner } from "@/components/AdBanner";
 import estilos from "./portal.module.css";
 
 export type AbaDoPortal = "acessar" | "inscricao" | "realizados";
@@ -75,6 +76,8 @@ export function PortalShell({
         </nav>
 
         <main className={estilos.conteudo}>{children}</main>
+
+        {aba !== null && <AdBanner slot="5022502518" format="auto" />}
 
         <footer className={estilos.rodape}>
           <CreditosParceiros align="responsive" />
