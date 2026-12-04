@@ -78,6 +78,11 @@ export function PortalShell({
 
         <footer className={estilos.rodape}>
           <CreditosParceiros align="responsive" />
+          <div style={{ marginTop: 12, fontSize: 12, opacity: 0.65 }}>
+            <Link href="/privacidade" style={{ textDecoration: "underline" }}>
+              Política de Privacidade
+            </Link>
+          </div>
         </footer>
       </div>
     </div>

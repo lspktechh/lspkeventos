@@ -66,6 +66,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="google" content="notranslate" />
         <meta name="googlebot" content="notranslate" />
         <meta name="robots" content="notranslate" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3366227989052368"
+          crossOrigin="anonymous"
+        />
       </head>
       <body className="notranslate" translate="no">
         {children}
