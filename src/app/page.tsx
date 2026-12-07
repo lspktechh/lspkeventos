@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { loginAttendee, selectEvent, type ParticipantData } from "@/lib/api";
 import { dataCurta } from "@/lib/datas";
 import { PortalShell } from "@/components/portal/PortalShell";
+import { AdBanner } from "@/components/AdBanner";
 import { Seta } from "@/components/portal/Seta";
 import estilos from "@/components/portal/portal.module.css";
 
@@ -212,7 +213,7 @@ export default function AcessarPage() {
   }
 
   return (
-    <PortalShell aba="acessar">
+    <PortalShell aba="acessar" mostrarAnuncioRodape={false}>
       <section className={estilos.secao}>
         <div className={estilos.cabecaSecao}>
           <h1 className={estilos.titulo}>Acesse sua conta</h1>
@@ -255,10 +256,12 @@ export default function AcessarPage() {
           Ainda não se inscreveu? <Link href="/inscricao">Fazer inscrição</Link>
         </p>
 
+        <AdBanner slot="5022502518" format="auto" />
+
         <div
           style={{
-            marginTop: 32,
-            paddingTop: 28,
+            marginTop: 20,
+            paddingTop: 24,
             borderTop: "1px solid rgba(255, 255, 255, 0.08)",
             display: "flex",
             flexDirection: "column",

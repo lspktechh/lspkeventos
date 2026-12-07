@@ -44,10 +44,12 @@ function Marca() {
 export function PortalShell({
   aba,
   larga = false,
+  mostrarAnuncioRodape = true,
   children,
 }: {
   aba?: AbaDoPortal | null;
   larga?: boolean;
+  mostrarAnuncioRodape?: boolean;
   children: ReactNode;
 }) {
   return (
@@ -77,7 +79,7 @@ export function PortalShell({
 
         <main className={estilos.conteudo}>{children}</main>
 
-        {aba !== null && <AdBanner slot="5022502518" format="auto" />}
+        {aba !== null && mostrarAnuncioRodape && <AdBanner slot="5022502518" format="auto" />}
 
         <footer className={estilos.rodape}>
           <CreditosParceiros align="responsive" />
