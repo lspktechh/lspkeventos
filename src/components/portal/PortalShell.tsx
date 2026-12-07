@@ -81,11 +81,33 @@ export function PortalShell({
 
         <footer className={estilos.rodape}>
           <CreditosParceiros align="responsive" />
-          <div style={{ marginTop: 12, fontSize: 12, opacity: 0.65 }}>
+          <nav
+            aria-label="Links institucionais"
+            style={{
+              marginTop: 14,
+              display: "flex",
+              flexWrap: "wrap",
+              gap: "8px 16px",
+              fontSize: 12,
+              opacity: 0.7,
+            }}
+          >
+            <Link href="/sobre" style={{ textDecoration: "underline" }}>
+              Sobre
+            </Link>
+            <Link href="/contato" style={{ textDecoration: "underline" }}>
+              Contato
+            </Link>
+            <Link href="/certificados" style={{ textDecoration: "underline" }}>
+              Validar Certificado
+            </Link>
+            <Link href="/termos" style={{ textDecoration: "underline" }}>
+              Termos de Uso
+            </Link>
             <Link href="/privacidade" style={{ textDecoration: "underline" }}>
               Política de Privacidade
             </Link>
-          </div>
+          </nav>
         </footer>
       </div>
     </div>

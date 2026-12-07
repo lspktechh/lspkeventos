@@ -254,6 +254,70 @@ export default function AcessarPage() {
         <p className={estilos.centro}>
           Ainda não se inscreveu? <Link href="/inscricao">Fazer inscrição</Link>
         </p>
+
+        <div
+          style={{
+            marginTop: 32,
+            paddingTop: 28,
+            borderTop: "1px solid rgba(255, 255, 255, 0.08)",
+            display: "flex",
+            flexDirection: "column",
+            gap: 20,
+            fontSize: 14,
+            lineHeight: 1.65,
+          }}
+        >
+          <div>
+            <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 8px" }}>
+              Como funciona a LSPK Eventos
+            </h2>
+            <p style={{ margin: 0, opacity: 0.8 }}>
+              A LSPK Eventos centraliza inscrições, credenciamento por QR Code, comprovantes de
+              presença e emissão de certificados digitais para congressos, palestras, workshops e
+              eventos universitários. Basta informar o mesmo e-mail utilizado na inscrição para
+              acessar todos os seus eventos em um só lugar.
+            </p>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+            <h2 style={{ fontSize: 16, fontWeight: 600, margin: 0 }}>Perguntas frequentes</h2>
+
+            <div>
+              <h3 style={{ fontSize: 14, fontWeight: 600, margin: "0 0 4px" }}>
+                Como baixar meu certificado?
+              </h3>
+              <p style={{ margin: 0, opacity: 0.78 }}>
+                Digite seu e-mail cadastrado acima, escolha o evento na lista e clique em{" "}
+                <strong>Baixar PDF</strong> na seção Meus documentos. O certificado é liberado
+                após o registro de presença e a conclusão do evento.
+              </p>
+            </div>
+
+            <div>
+              <h3 style={{ fontSize: 14, fontWeight: 600, margin: "0 0 4px" }}>
+                Como apresentar o QR Code no dia do evento?
+              </h3>
+              <p style={{ margin: 0, opacity: 0.78 }}>
+                Ao acessar sua inscrição, o QR Code pessoal fica disponível imediatamente na tela
+                e também pode ser salvo no celular para agilizar o check-in na entrada.
+              </p>
+            </div>
+
+            <div>
+              <h3 style={{ fontSize: 14, fontWeight: 600, margin: "0 0 4px" }}>
+                Como validar a autenticidade de um certificado?
+              </h3>
+              <p style={{ margin: 0, opacity: 0.78 }}>
+                Todo certificado emitido pela plataforma contém um código único. Você pode conferir
+                a validade publicamente na página de{" "}
+                <Link href="/certificados" style={{ textDecoration: "underline" }}>
+                  validação de certificados
+                </Link>
+                .
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
     </PortalShell>
   );
