@@ -279,35 +279,98 @@ export default function AcessarPage() {
             </p>
           </div>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-            <h2 style={{ fontSize: 16, fontWeight: 600, margin: 0 }}>Perguntas frequentes</h2>
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 4px" }}>Perguntas frequentes</h2>
 
-            <div>
-              <h3 style={{ fontSize: 14, fontWeight: 600, margin: "0 0 4px" }}>
-                Como baixar meu certificado?
-              </h3>
-              <p style={{ margin: 0, opacity: 0.78 }}>
+            <details
+              style={{
+                border: "1px solid rgba(255, 255, 255, 0.1)",
+                borderRadius: 12,
+                background: "rgba(255, 255, 255, 0.025)",
+                padding: "12px 14px",
+              }}
+            >
+              <summary
+                style={{
+                  fontSize: 14,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                  listStyle: "none",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 12,
+                }}
+              >
+                <span>Como baixar meu certificado?</span>
+                <span aria-hidden="true" style={{ opacity: 0.6, fontSize: 16, lineHeight: 1 }}>
+                  +
+                </span>
+              </summary>
+              <p style={{ margin: "10px 0 0", opacity: 0.78, lineHeight: 1.6 }}>
                 Digite seu e-mail cadastrado acima, escolha o evento na lista e clique em{" "}
                 <strong>Baixar PDF</strong> na seção Meus documentos. O certificado é liberado
                 após o registro de presença e a conclusão do evento.
               </p>
-            </div>
+            </details>
 
-            <div>
-              <h3 style={{ fontSize: 14, fontWeight: 600, margin: "0 0 4px" }}>
-                Como apresentar o QR Code no dia do evento?
-              </h3>
-              <p style={{ margin: 0, opacity: 0.78 }}>
+            <details
+              style={{
+                border: "1px solid rgba(255, 255, 255, 0.1)",
+                borderRadius: 12,
+                background: "rgba(255, 255, 255, 0.025)",
+                padding: "12px 14px",
+              }}
+            >
+              <summary
+                style={{
+                  fontSize: 14,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                  listStyle: "none",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 12,
+                }}
+              >
+                <span>Como apresentar o QR Code no dia do evento?</span>
+                <span aria-hidden="true" style={{ opacity: 0.6, fontSize: 16, lineHeight: 1 }}>
+                  +
+                </span>
+              </summary>
+              <p style={{ margin: "10px 0 0", opacity: 0.78, lineHeight: 1.6 }}>
                 Ao acessar sua inscrição, o QR Code pessoal fica disponível imediatamente na tela
                 e também pode ser salvo no celular para agilizar o check-in na entrada.
               </p>
-            </div>
+            </details>
 
-            <div>
-              <h3 style={{ fontSize: 14, fontWeight: 600, margin: "0 0 4px" }}>
-                Como validar a autenticidade de um certificado?
-              </h3>
-              <p style={{ margin: 0, opacity: 0.78 }}>
+            <details
+              style={{
+                border: "1px solid rgba(255, 255, 255, 0.1)",
+                borderRadius: 12,
+                background: "rgba(255, 255, 255, 0.025)",
+                padding: "12px 14px",
+              }}
+            >
+              <summary
+                style={{
+                  fontSize: 14,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                  listStyle: "none",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 12,
+                }}
+              >
+                <span>Como validar a autenticidade de um certificado?</span>
+                <span aria-hidden="true" style={{ opacity: 0.6, fontSize: 16, lineHeight: 1 }}>
+                  +
+                </span>
+              </summary>
+              <p style={{ margin: "10px 0 0", opacity: 0.78, lineHeight: 1.6 }}>
                 Todo certificado emitido pela plataforma contém um código único. Você pode conferir
                 a validade publicamente na página de{" "}
                 <Link href="/certificados" style={{ textDecoration: "underline" }}>
@@ -315,7 +378,7 @@ export default function AcessarPage() {
                 </Link>
                 .
               </p>
-            </div>
+            </details>
           </div>
         </div>
       </section>
